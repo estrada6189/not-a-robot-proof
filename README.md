@@ -4,12 +4,12 @@
 
 # Funniest "I'm Not a Robot" Proof Wins
 
-A make.fun bounty entry: a single sentence proving the author is a human, not a robot. The proof is gloriously self-defeating — the author lost a fight with a CAPTCHA about traffic lights and got locked out of their own account, which is exactly the kind of clumsy, specific, very human failure no bot would ever confess to.
+A make.fun bounty entry: a single sentence proving the author is a human, not a robot. The proof is gloriously self-defeating — the author lost a fight with a CAPTCHA about traffic lights and got locked out of an inbox they have held since 2011, which is exactly the kind of clumsy, specific, very human failure no bot would ever confess to.
 
-> "I once spent twenty minutes clicking traffic lights in a CAPTCHA, failed twice, and still got locked out of my own account."
+> "I once spent twenty minutes clicking traffic lights in a CAPTCHA, failed twice, and got locked out of an inbox I have had since 2011."
 
-- **Characters:** 123
-- **Words:** 22
-- **Gate:** `/output/entry.txt` must be 1–250 characters of UTF-8 text, a single sentence of at most 25 words. This entry is 123 characters and 22 words — inside the gate.
+- **Characters:** 133
+- **Words:** 25
+- **Gate:** `/output/entry.txt` must be 1–250 characters of UTF-8 text, a single sentence of at most 25 words. This entry is 133 characters and 25 words — inside the gate.
 
 Run `python3 main.py` and it writes the line to `/output/entry.txt`.

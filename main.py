@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Writes one funny one-line proof of humanity to /output/entry.txt."""
 
-LINE = "I once spent twenty minutes clicking traffic lights in a CAPTCHA, failed twice, and still got locked out of my own account."
+LINE = "I once spent twenty minutes clicking traffic lights in a CAPTCHA, failed twice, and got locked out of an inbox I have had since 2011."
 
 def main():
     assert 1 <= len(LINE) <= 250, f"line is {len(LINE)} chars, must be 1-250"
